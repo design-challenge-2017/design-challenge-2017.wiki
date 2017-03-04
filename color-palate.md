@@ -1,6 +1,6 @@
 Icons: 
-#FCB717 yellowish
-#EA5260 pinkish
+- #FCB717 yellowish
+- #EA5260 pinkish
 #76A95A light-green
 #7195AD blue-grey
 #5A7047 green-brown
